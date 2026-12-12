@@ -1,0 +1,10 @@
+# Analysis environment used for the paper (Python 3.13.18)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+statsmodels==0.15.0
+# Not pinned in the notebook; run scripts/record_environment.py in the original
+# environment and fill in the exact versions before release:
+# torch==
+# opencv-python==

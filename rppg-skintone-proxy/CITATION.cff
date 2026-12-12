@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Luma-Based Skin-Tone Proxies Can Be Inseparable from Image Brightness in Uncontrolled Video"
+authors:
+  - family-names: "Abd UrRehman"
+    given-names: "Ahmed"
+  - family-names: "Ujager"
+    given-names: "Farhan Sabir"
+license: MIT
+repository-code: "https://github.com/<YOUR-USER>/rppg-skintone-proxy"
